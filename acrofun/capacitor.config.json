@@ -1,0 +1,10 @@
+{
+  "appId": "acrofun.io",
+  "appName": "acrofun",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "appId": "acrophobia.app",
+  "appName": "acrophobiaFUN",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false
+    }
+  }
+}

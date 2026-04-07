@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acrophobia Clone</title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        
+        <!-- Header -->
+        <header id="header">
+            <h1>ACROPHOBIA</h1>
+            <div id="target-score">Target: 30</div>
+        </header>
+
+        <!-- Main Layout -->
+        <main id="main-layout">
+            
+            <!-- Left Panel: Game Stage -->
+            <section id="game-stage">
+                
+                <div id="phase-banner">WAITING FOR PLAYERS (LOBBY)</div>
+                <div id="timer-display" class="hidden">00</div>
+                
+                <div id="acronym-display" class="hidden">
+                    <h2>Current Acronym:</h2>
+                    <div id="letters">---</div>
+                </div>
+
+                <div id="submission-area" class="hidden">
+                    <input type="text" id="acronym-input" autocomplete="off" placeholder="Type your phrase here...">
+                    <button id="submit-btn" disabled>Submit</button>
+                    <div id="error-msg" class="hidden">Phrase does not match letters!</div>
+                </div>
+
+                <div id="voting-area" class="hidden">
+                    <h2>Vote for the best!</h2>
+                    <ul id="options-list">
+                        <!-- Voting options injected here -->
+                    </ul>
+                </div>
+
+                <div id="results-area" class="hidden">
+                    <h2>Round Results</h2>
+                    <ul id="results-list">
+                        <!-- Results injected here -->
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Right Panel: Player List -->
+            <aside id="player-panel">
+                <h2>Players</h2>
+                <ul id="player-list">
+                    <!-- Players injected here via socket -->
+                </ul>
+            </aside>
+        </main>
+
+        <!-- Bottom Panel: Chat -->
+        <footer id="chat-panel">
+            <div id="chat-messages">
+                <!-- Chat injected here -->
+            </div>
+            <form id="chat-form">
+                <input id="chat-input" autocomplete="off" placeholder="Type message... (or ~name NewName)" />
+                <button>Send</button>
+            </form>
+        </footer>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+</body>
+</html>
