@@ -1,0 +1,10 @@
+{
+  "appId": "com.simsoccer.app",
+  "appName": "simsoccer",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false
+    }
+  }
+}

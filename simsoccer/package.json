@@ -1,0 +1,27 @@
+{
+  "name": "simsoccer",
+  "version": "1.0.0",
+  "description": "A new Capacitor app for simsoccer",
+  "type": "module",
+  "keywords": [
+    "capacitor",
+    "mobile",
+    "simsoccer"
+  ],
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@capacitor/core": "latest",
+    "@capacitor/camera": "latest",
+    "@capacitor/splash-screen": "latest"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "latest",
+    "vite": "^7.3.1"
+  },
+  "author": "",
+  "license": "ISC"
+}
